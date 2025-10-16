@@ -10,10 +10,9 @@ export default function MediaCard({ item }) {
     ? `https://image.tmdb.org/t/p/w342${item.poster_path}`
     : null;
 
-  // 🔹 Voto convertito da 1–10 → 1–5
+
   const stars = Math.ceil(vote / 2);
 
-  // 🔹 Bandiere base
   const flags = {
     it: "🇮🇹",
     en: "🇬🇧",
